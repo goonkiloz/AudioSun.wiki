@@ -125,3 +125,7 @@ As a registered User, I want to be able to manage content I created, so I can ke
 As a registered User, I want to be able to create and manage playlists, so that I can connect with others who share my tastes.
 
 As a registered User, I want to be able to comment and like other users content, so that I can help support and encourage other that add content to the community.
+
+## Quick Links
+
+[API Docs](https://github.com/goonkiloz/AudioSun/wiki/Api-Docs)
